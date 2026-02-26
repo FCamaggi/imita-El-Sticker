@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Chewy&family=Nunito:wght@400;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-pastel-pink: #FFE8F0;
+  --color-pink-card: #FFB3D9;
+  --color-cream: #FFF9FC;
+  --color-dark-grey: #2D2D2D;
+  --color-lavender: #D4A5F5;
+  --color-coral: #FF87B2;
+  --color-peach: #FFA69E;
+
+  --font-display: "Chewy", cursive;
+  --font-body: "Nunito", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, var(--color-pastel-pink) 0%, #FFD6E8 100%);
+  font-family: var(--font-body);
+  color: var(--color-dark-grey);
+}
+
+/* Custom utility for the sticker text effect */
+.text-sticker {
+  font-family: var(--font-display);
+  color: #FFFFFF; /* Pure white as requested */
+  /* Using multiple text-shadows to simulate a thick stroke without internal overlaps */
+  text-shadow: 
+    3px 3px 0 var(--color-dark-grey),
+    -1px -1px 0 var(--color-dark-grey),  
+    1px -1px 0 var(--color-dark-grey),
+    -1px 1px 0 var(--color-dark-grey),
+    1px 1px 0 var(--color-dark-grey);
+  paint-order: stroke fill;
+}
+
